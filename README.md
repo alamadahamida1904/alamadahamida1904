@@ -1,6 +1,5 @@
 # 👋 Hi, I'm Hamida Alamada
-I am a passionate Information Systems student currently in my third year. I love bridging the gap between business needs and
-
+I am a passionate 3rd-year Information Systems student who enjoys building real-world systems and collaborating with teams to create practical technology solutions. I am interested in web development, system design, and project management, and I continuously work on improving my technical and leadership skills through academic and collaborative projects.
 ### 🌸 About Me
 
 🎓 Currently pursuing my Bachelor's Degree in Information Systems as a 3rd-year student.  
