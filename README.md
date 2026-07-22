@@ -1,9 +1,9 @@
 # 👋 Hi, I'm HAMIDA A. ALAMADA
-I am a passionate 3rd-year Information Systems student who enjoys building real-world systems and collaborating with teams to create practical technology solutions. I am interested in web development, system design, and project management, and I continuously work on improving my technical and leadership skills through academic and collaborative projects.
+I am a passionate 4rth-year Information Systems student who enjoys building real-world systems and collaborating with teams to create practical technology solutions. I am interested in web development, system design, and project management, and I continuously work on improving my technical and leadership skills through academic and collaborative projects.
 
 ### 🌸 About Me
 
-🎓 Currently pursuing my Bachelor's Degree in Information Systems as a 3rd-year student.  
+🎓 Currently pursuing my Bachelor's Degree in Information Systems as a 4rth-year student.  
 🏫 Working hard on building real-world projects for my major subjects to strengthen my skills and prepare for the tech industry.  
 👥 Experienced in collaborative development—I enjoy working with team partners and contributing to existing systems by adding new features and capabilities.  
 
